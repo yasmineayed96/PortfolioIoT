@@ -28,7 +28,7 @@ export const site = {
   name: "Yasmine Ayed",
   role: "Computer Science Student | IoT Developer",
   bio: "",
-  location: "Tunisia",
+  location: "Sousse",
   cvUrl: "/cv.pdf",
   // Replace with your Formspree endpoint: https://formspree.io
   formspreeEndpoint: "https://formspree.io/f/your-id",
